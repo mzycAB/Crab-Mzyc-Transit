@@ -1,0 +1,67 @@
+# ---- Gradle ----
+.gradle/
+build/
+out/
+classes/
+
+# ---- Forge run directories ----
+run/
+run-*/
+logs/
+crash-reports/
+debug/
+*.log
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+eclipse/
+bin/
+.vscode/
+.fleet/
+.vs/
+
+# ---- 编译产物 / 生成物 ----
+*.class
+__pycache__/
+*.pyc
+# Forge datagen 的增量缓存（src/generated/.cache 是机器相关的，不该进版本库）
+**/.cache/
+# Mixin 调试导出（-Dmixin.debug.export=true 时生成在工程根目录）
+.mixin.out/
+# 注意：不要把 src/generated/ 加进来 —— build.gradle 里明确把它登记为
+# sourceSets.main.resources 的源目录（Forge datagen 的输出就该进版本库）。
+# 之前这里误加了 src/generated/，会让以后任何 datagen 产物被静默忽略。
+
+# ---- 构建产物 / 编辑器残留 ----
+# 根目录下手滑复制进来的成品 jar（libs/ 里那个编译依赖单独放行到下面）
+/*.jar
+*.bak
+*.tmp
+*.orig
+*.rej
+*~
+
+# ---- Local build dependency (large binary, see libs/README.md) ----
+libs/*.jar
+
+# ---- 工具/助手本地目录 ----
+.workbuddy/
+.workbuddy-ai/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- JVM crash dumps ----
+*.hprof
+hs_err_pid*
+replay_pid*

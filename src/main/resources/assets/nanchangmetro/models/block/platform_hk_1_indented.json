@@ -1,0 +1,9 @@
+{
+  "parent": "nanchangmetro:block/platform_base_indented",
+  "textures": {
+    "main": "block/stone",
+    "front": "block/stone",
+    "inner": "block/stone_bricks",
+    "top": "nanchangmetro:block/platform_hk_1"
+  }
+}

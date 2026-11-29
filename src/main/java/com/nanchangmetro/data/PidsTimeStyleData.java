@@ -1,0 +1,49 @@
+package com.nanchangmetro.data;
+
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.saveddata.SavedData;
+
+/**
+ * 世界存档里的 PIDS 时间样式（服务端权威）。
+ * <p>
+ * 存在主世界的数据目录里，跟着存档走：同一个世界所有玩家 / 所有 PIDS 共用一份设定。
+ * 存档里没有这份数据时就是 {@link PidsTimeStyle#GAME_TIME}（第一次加入模组的默认值）。
+ */
+public final class PidsTimeStyleData extends SavedData {
+
+    private static final String FILE_NAME = "nanchangmetro_pids_time_style";
+    private static final String TAG_STYLE = "style";
+
+    private int style = PidsTimeStyle.GAME_TIME;
+
+    public static PidsTimeStyleData get(ServerLevel level) {
+        ServerLevel overworld = level.getServer().overworld();
+        return overworld.getDataStorage().computeIfAbsent(
+                PidsTimeStyleData::load, PidsTimeStyleData::new, FILE_NAME);
+    }
+
+    private static PidsTimeStyleData load(CompoundTag tag) {
+        PidsTimeStyleData data = new PidsTimeStyleData();
+        data.style = PidsTimeStyle.clamp(tag.getInt(TAG_STYLE));
+        return data;
+    }
+
+    public int style() {
+        return style;
+    }
+
+    public void setStyle(int newStyle) {
+        int clamped = PidsTimeStyle.clamp(newStyle);
+        if (clamped != style) {
+            style = clamped;
+            setDirty();
+        }
+    }
+
+    @Override
+    public CompoundTag save(CompoundTag tag) {
+        tag.putInt(TAG_STYLE, style);
+        return tag;
+    }
+}
