@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Crab Mzyc Transit for Minecraft Transit Railway 4 (Fabric 1.21.1)",
+  "authors": [
+    "TiZhengXie",
+    "mzycAB"
+  ],
+  "license": "${mod_license}",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nanchangmetro.NanchangMetro"
+    ],
+    "client": [
+      "com.nanchangmetro.client.NanchangMetroClient"
+    ]
+  },
+  "accessWidener": "nanchangmetro.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "mtr": ">=4.1.0-beta.2"
+  }
+}

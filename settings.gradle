@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+// 注意：这里刻意不加 org.gradle.toolchains.foojay-resolver-convention。
+// 它的 0.7.0 会把 gson 2.9.1 带到 settings 类路径（settings 类加载器是项目脚本类路径的父级），
+// 遮蔽 Loom 自带的 gson 2.10.1；而 gson 2.9.1 无法反序列化 record（Loom 的 VersionsManifest 是 record），
+// 于是构建直接崩在 "Unexpected IllegalAccessException occurred (Gson 2.9.1)"。
+// 本工程固定用 JDK 17 构建（build.gradle 的 toolchain 也是 17），不需要自动下载 JDK。

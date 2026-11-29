@@ -1,0 +1,23 @@
+accessWidener v2 named
+
+# 站名牌 RenderType：原版 entityCutoutNoCull 的 TextureStateShard 固定 (blur=false, mipmap=false)，
+# 会在每次绑定贴图时把过滤强制改回 GL_NEAREST，导致高分辨率站名贴图缩小取样出现颗粒感。
+# 这里自己拼一个「线性 + mipmap + 半透明混合」的 RenderType，需要把这些 protected 字段开成 public。
+accessible field net/minecraft/client/renderer/RenderStateShard NO_CULL Lnet/minecraft/client/renderer/RenderStateShard$CullStateShard;
+accessible field net/minecraft/client/renderer/RenderStateShard LIGHTMAP Lnet/minecraft/client/renderer/RenderStateShard$LightmapStateShard;
+accessible field net/minecraft/client/renderer/RenderStateShard OVERLAY Lnet/minecraft/client/renderer/RenderStateShard$OverlayStateShard;
+
+# 站名牌用半透明混合（见 RenderNanchangPSDDiaoban#createSignRenderType）：
+# cutout 的 alpha 裁剪配合 mipmap 会把远处的字越采越粗，混合才能按覆盖率正确变细。
+accessible field net/minecraft/client/renderer/RenderStateShard RENDERTYPE_ENTITY_TRANSLUCENT_SHADER Lnet/minecraft/client/renderer/RenderStateShard$ShaderStateShard;
+accessible field net/minecraft/client/renderer/RenderStateShard TRANSLUCENT_TRANSPARENCY Lnet/minecraft/client/renderer/RenderStateShard$TransparencyStateShard;
+accessible field net/minecraft/client/renderer/RenderStateShard COLOR_WRITE Lnet/minecraft/client/renderer/RenderStateShard$WriteMaskStateShard;
+
+# PIDS 动态文字要使用随模组打包的字体（font/pids.json），需要拿到 FontManager
+# 已加载的 FontSet；原版这两个字段都是 private。
+accessible field net/minecraft/client/Minecraft fontManager Lnet/minecraft/client/gui/font/FontManager;
+accessible field net/minecraft/client/gui/font/FontManager fontSets Ljava/util/Map;
+
+# 站名牌自建 RenderType 要 new 这两个内部类（原版是 protected 内部类）
+accessible class net/minecraft/client/renderer/RenderType$CompositeState
+accessible class net/minecraft/client/renderer/RenderStateShard$TextureStateShard

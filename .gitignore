@@ -1,0 +1,66 @@
+# ---- Gradle ----
+.gradle/
+build/
+out/
+classes/
+
+# ---- 运行目录（Fabric runClient / runServer 默认 run/，自定义 run-*） ----
+run/
+run-*/
+logs/
+crash-reports/
+debug/
+*.log
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.metadata/
+.classpath
+.project
+*.launch
+eclipse/
+bin/
+.vscode/
+.fleet/
+.vs/
+
+# ---- 编译产物 / 生成物 ----
+*.class
+__pycache__/
+*.pyc
+**/.cache/
+# Mixin 调试导出（-Dmixin.debug.export=true 时生成在工程根目录）
+.mixin.out/
+# Loom genSources 反编译源码（本机缓存在 .gradle/loom-cache，老版本 Loom 会写到工程根目录）
+remappedSrc/
+
+# ---- 构建产物 / 编辑器残留 ----
+# 根目录下手滑复制进来的成品 jar（libs/ 里那个编译依赖单独放行到下面）
+/*.jar
+*.bak
+*.tmp
+*.orig
+*.rej
+*~
+
+# ---- Local build dependency (large binary, see libs/README.md) ----
+# MTR 4.1 Fabric jar（111MB，intermediary 命名空间，Loom 负责 remap）
+libs/*.jar
+
+# ---- 工具/助手本地目录 ----
+.workbuddy/
+.workbuddy-ai/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- JVM crash dumps ----
+*.hprof
+hs_err_pid*
+replay_pid*

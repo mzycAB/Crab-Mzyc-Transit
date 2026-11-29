@@ -1,0 +1,244 @@
+{
+  "variants": {
+    "end=false,facing=north,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower"
+    },
+    "end=false,facing=north,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower"
+    },
+    "end=false,facing=north,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower"
+    },
+    "end=false,facing=north,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower"
+    },
+    "end=false,facing=north,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper"
+    },
+    "end=false,facing=north,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper"
+    },
+    "end=false,facing=north,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper"
+    },
+    "end=false,facing=north,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper"
+    },
+    "end=true,facing=north,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower"
+    },
+    "end=true,facing=north,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower"
+    },
+    "end=true,facing=north,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower"
+    },
+    "end=true,facing=north,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower"
+    },
+    "end=true,facing=north,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper"
+    },
+    "end=true,facing=north,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper"
+    },
+    "end=true,facing=north,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper"
+    },
+    "end=true,facing=north,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper"
+    },
+    "end=false,facing=east,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 90
+    },
+    "end=false,facing=east,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 90
+    },
+    "end=false,facing=east,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 90
+    },
+    "end=false,facing=east,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 90
+    },
+    "end=false,facing=east,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 90
+    },
+    "end=false,facing=east,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 90
+    },
+    "end=false,facing=east,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 90
+    },
+    "end=false,facing=east,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 90
+    },
+    "end=true,facing=east,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 90
+    },
+    "end=true,facing=east,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 90
+    },
+    "end=true,facing=east,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 90
+    },
+    "end=true,facing=east,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 90
+    },
+    "end=true,facing=east,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 90
+    },
+    "end=true,facing=east,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 90
+    },
+    "end=true,facing=east,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 90
+    },
+    "end=true,facing=east,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 90
+    },
+    "end=false,facing=south,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 180
+    },
+    "end=false,facing=south,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 180
+    },
+    "end=false,facing=south,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 180
+    },
+    "end=false,facing=south,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 180
+    },
+    "end=false,facing=south,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 180
+    },
+    "end=false,facing=south,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 180
+    },
+    "end=false,facing=south,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 180
+    },
+    "end=false,facing=south,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 180
+    },
+    "end=true,facing=south,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 180
+    },
+    "end=true,facing=south,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 180
+    },
+    "end=true,facing=south,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 180
+    },
+    "end=true,facing=south,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 180
+    },
+    "end=true,facing=south,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 180
+    },
+    "end=true,facing=south,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 180
+    },
+    "end=true,facing=south,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 180
+    },
+    "end=true,facing=south,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 180
+    },
+    "end=false,facing=west,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 270
+    },
+    "end=false,facing=west,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 270
+    },
+    "end=false,facing=west,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 270
+    },
+    "end=false,facing=west,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 270
+    },
+    "end=false,facing=west,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 270
+    },
+    "end=false,facing=west,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 270
+    },
+    "end=false,facing=west,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 270
+    },
+    "end=false,facing=west,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 270
+    },
+    "end=true,facing=west,half=lower,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 270
+    },
+    "end=true,facing=west,half=lower,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_lower",
+      "y": 270
+    },
+    "end=true,facing=west,half=lower,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 270
+    },
+    "end=true,facing=west,half=lower,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_lower",
+      "y": 270
+    },
+    "end=true,facing=west,half=upper,side=left,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 270
+    },
+    "end=true,facing=west,half=upper,side=left,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_left_upper",
+      "y": 270
+    },
+    "end=true,facing=west,half=upper,side=right,unlocked=false": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 270
+    },
+    "end=true,facing=west,half=upper,side=right,unlocked=true": {
+      "model": "nanchangmetro:block/psd_door_right_upper",
+      "y": 270
+    }
+  }
+}
