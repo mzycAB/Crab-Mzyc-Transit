@@ -1,0 +1,12 @@
+{
+  "providers": [
+    {
+      "type": "ttf",
+      "file": "nanchangmetro:psd_sign.ttf",
+      "size": 13.0,
+      "oversample": 8.0,
+      "shift": [0, 0],
+      "skip": ""
+    }
+  ]
+}

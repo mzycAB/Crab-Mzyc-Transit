@@ -1,0 +1,70 @@
+{
+  "credit": "Converted from the Nanchang Metro Mod Blockbench pack",
+  "textures": {
+    "0": "nanchangmetro:block/diaoban1",
+    "1": "nanchangmetro:block/diaoban2",
+    "particle": "nanchangmetro:block/diaoban1"
+  },
+  "elements": [
+    {
+      "from": [
+        15,
+        1.38115,
+        5.1391
+      ],
+      "to": [
+        16,
+        2.38115,
+        5.5391
+      ],
+      "rotation": {
+        "origin": [
+          17,
+          0,
+          4.4
+        ],
+        "axis": "x",
+        "angle": 22.5,
+        "rescale": false
+      },
+      "faces": {
+        "south": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ]
+}
