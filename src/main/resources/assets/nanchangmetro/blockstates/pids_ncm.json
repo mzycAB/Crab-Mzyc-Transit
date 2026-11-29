@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,mirror=false": {
+      "model": "nanchangmetro:block/pids_ncm",
+      "y": 90
+    },
+    "facing=north,mirror=true": {
+      "model": "nanchangmetro:block/pids_ncm_partner",
+      "y": 90
+    },
+    "facing=east,mirror=false": {
+      "model": "nanchangmetro:block/pids_ncm",
+      "y": 180
+    },
+    "facing=east,mirror=true": {
+      "model": "nanchangmetro:block/pids_ncm_partner",
+      "y": 180
+    },
+    "facing=south,mirror=false": {
+      "model": "nanchangmetro:block/pids_ncm",
+      "y": 270
+    },
+    "facing=south,mirror=true": {
+      "model": "nanchangmetro:block/pids_ncm_partner",
+      "y": 270
+    },
+    "facing=west,mirror=false": {
+      "model": "nanchangmetro:block/pids_ncm",
+      "y": 0
+    },
+    "facing=west,mirror=true": {
+      "model": "nanchangmetro:block/pids_ncm_partner",
+      "y": 0
+    }
+  }
+}
