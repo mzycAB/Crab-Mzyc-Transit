@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "nanchangmetro:platform",
+    "nanchangmetro:platform_indented",
+    "nanchangmetro:station_name_wall_a_white",
+    "nanchangmetro:station_name_wall_a_gray",
+    "nanchangmetro:station_name_wall_a_black",
+    "nanchangmetro:station_name_wall_b_white",
+    "nanchangmetro:station_name_wall_b_gray",
+    "nanchangmetro:station_name_wall_b_black",
+    "nanchangmetro:pids_ncm",
+    "nanchangmetro:pids_pole_ncm",
+    "nanchangmetro:ncm_driver_door",
+    "nanchangmetro:ncm_driver_door_top"
+  ]
+}

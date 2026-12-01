@@ -1,0 +1,16 @@
+Crab Mzyc Transit — 致谢
+
+本模组依赖或受益于以下项目，谨此致谢。
+
+Minecraft Transit Railway（MTR）
+  提供线路、车站、站台与屏蔽门控制接口。本模组的门体开合、导向标识与班次信息
+  均通过 MTR 的公开 API 实现，不包含其源代码。
+
+Minecraft Forge / Fabric
+  模组加载、事件与渲染框架。
+
+资源
+  方块模型与贴图源自本模组作者自制的 NCM3 资源包。
+
+Minecraft 是 Mojang Studios 的商标。本项目为独立开发的第三方模组，
+与 Mojang Studios 及 MTR 官方无隶属关系。

@@ -1,0 +1,62 @@
+plugins {
+    id 'fabric-loom' version '1.8.13'
+}
+
+version = project.mod_version
+group = project.mod_group_id
+
+base {
+    // jar 名固定为 "Crab Mzyc Transit 1201"（mod_id 仍为小写 nanchangmetro——注册表/资源路径要求小写）
+    archivesName = 'Crab Mzyc Transit 1201'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+loom {
+    // 站名牌 RenderType / PIDS 字体要访问原版 protected 字段（见 nanchangmetro.accesswidener）
+    accessWidenerPath = file('src/main/resources/nanchangmetro.accesswidener')
+}
+
+repositories {
+    maven {
+        name = 'Fabric'
+        url = 'https://maven.fabricmc.net/'
+    }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings loom.officialMojangMappings()
+
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    // 源码里用 @Nullable 标注可空参数（原 Forge 版由 Forge 传递提供 javax.annotation）
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+
+    // Minecraft Transit Railway 4.0.5 (Fabric 1.20.1) - 本地 jar，
+    // 内部是 intermediary 命名空间，必须走 modImplementation 让 Loom remap
+    modImplementation files('libs/mtr4-fabric.jar')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'mod_id', project.mod_id
+    inputs.property 'mod_name', project.mod_name
+    inputs.property 'mod_authors', project.mod_authors
+    inputs.property 'mod_license', project.mod_license
+
+    filesMatching('fabric.mod.json') {
+        expand 'version'    : project.version,
+                'mod_id'     : project.mod_id,
+                'mod_name'   : project.mod_name,
+                'mod_authors': project.mod_authors,
+                'mod_license': project.mod_license
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}

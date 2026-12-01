@@ -1,0 +1,7 @@
+{
+  "parent": "nanchangmetro:block/platform_base",
+  "textures": {
+    "main": "block/stone",
+    "top": "nanchangmetro:block/platform_na_2"
+  }
+}
